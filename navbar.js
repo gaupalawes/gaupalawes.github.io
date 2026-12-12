@@ -1,7 +1,7 @@
 // universal navbar!! :)
 document.addEventListener("DOMContentLoaded", () => {
     const navHTML = `
-    <nav class="bg-white px-6 md:px-12 lg:px-24 xl:px-40 py-4 flex items-center justify-between relative">
+    <nav class="px-6 md:px-12 lg:px-24 xl:px-40 py-4 flex items-center justify-between relative">
         <a href="index.html" class="text-xl font-bold tracking-tight text-zinc-900">
             GAUPALAWES
         </a>

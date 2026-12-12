@@ -19,3 +19,22 @@ p {
 body {
     background-color: rgb(82, 114, 80);
 }
+
+.profile-ring {
+  display: inline-block;
+  margin-top: 2%;
+  margin-left: 2%;
+  padding: 5px; 
+  border-radius: 20%;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.3);
+}
+
+.profile-ring img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  border-radius: 10%;
+  object-fit: cover;
+  border: 3px solid #243c27;
+}
