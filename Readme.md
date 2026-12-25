@@ -1,1 +1,1 @@
-# gaupalawes.github.io
+A portfolio website built using HTML, CSS(somewhere tailwindcss) & JS.
